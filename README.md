@@ -98,11 +98,6 @@
 <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a>
 </p>
 
-<h3 align="center">GitHub Statistics</h3>
-<p align="center">
-  <img src="./metrics/stats.svg" alt="GitHub Statistics" />
-</p>
-
 <h3 align="center">Most Used Languages</h3>
 <p align="center">
   <img src="./metrics/languages.svg" alt="Most Used Languages" />
